@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #121c2b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #1b2838;
+  width: 90%;
+  max-width: 950px;
+  padding: 50px;
+  border-radius: 16px;
+  position: relative;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e2b714;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.scores {
+  text-align: right;
+  font-size: 18px;
+  color: white;
+}
+
+.scores p {
+  margin-bottom: 5px;
+}
+
+.word {
+  font-size: 55px;
+  font-weight: bold;
+  color: #a8b3cf;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 70%;
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 8px;
+  border: 1px solid #32475e;
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  outline: none;
+}
+
+.timer {
+  margin-top: 40px;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+.modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0d1b2a;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  display: none;
+}
+
+.modal-title {
+  background-color: #1b263b;
+  padding: 12px 40px;
+  border-radius: 30px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #e0e1dd;
+  border: 1px solid #415a77;
+}
+
+.modal-result {
+  background-color: #1b263b;
+  padding: 12px 50px;
+  border-radius: 30px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #e0e1dd;
+  border: 1px solid #415a77;
+}
+
+#restart-btn {
+  background-color: #e2b714;
+  color: #0d1b2a;
+  border: none;
+  padding: 14px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+#restart-btn:hover {
+  opacity: 0.9;
+}

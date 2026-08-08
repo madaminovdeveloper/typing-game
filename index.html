@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="header">
+      <div class="logo">
+        <span class="icon">⌨</span>
+        <span class="logo-text">monkeytype</span>
+      </div>
+      <div class="scores">
+        <p>score: <span id="score">0</span></p>
+        <p>HighScore: <span id="high-score">0</span></p>
+      </div>
+    </div>
+
+    <div class="word" id="word">word</div>
+
+    <input type="text" id="input" placeholder="So'zni kiriting..." autocomplete="off">
+
+    <div class="timer">
+      time: <span id="time">10</span>
+    </div>
+
+    <div class="modal" id="modal">
+      <div class="modal-title">Game Over</div>
+      <div class="modal-result">Your result: <span id="final-score">0</span></div>
+      <button id="restart-btn">TRY AGAIN</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
