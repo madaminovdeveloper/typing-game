@@ -125,3 +125,13 @@ input {
 #restart-btn:hover {
   opacity: 0.9;
 }
+
+
+select{
+  padding: 5px 10px;
+  margin: 0 auto;
+  background-color: #0d1b2a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
